@@ -1,3 +1,7 @@
+### Descarga de Drivers
+[Descarga Drivers](http://www.okiexecutiveseries.es/support/drivers/index.aspx)
+
+
 ### USUARIO Y CONTRASEÑA
 
 **Usuario: admin**  o bien        **Usuario: root**                        
