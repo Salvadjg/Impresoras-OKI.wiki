@@ -1,8 +1,8 @@
 ### USUARIO Y CONTRASEÑA
 
-**Usuario: admin**
+**Usuario: admin**  o bien        **Usuario: root**                        
 
-**Pass: aaaaaa**
+**Pass: aaaaaa**    o bien        **Pass: 123456**
 
 1. Entrar vía explorador web a la impresora para poder configurar IP, mascara de subred, DNS (bien del servidor del cliente o bien dns externos al cliente)
 
