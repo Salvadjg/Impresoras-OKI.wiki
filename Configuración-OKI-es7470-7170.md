@@ -1,5 +1,11 @@
 **Pass: 123456**
 
+#### Actualizar Firmware
+ - Pulsar 4 9 y encender (MANTENER 49 HASTA VER PANTALLA)
+ - Cargar el nuevo Firmware
+ - Después de cargar el FIRM apagamos máquina y iniciamos con el **0** **8** hasta escuchar el pitido, una vez inicia la 
+   apagamos para confirmar el cambio de FIRM.
+
 #### Configurar códigos al iniciar la máquina
  - Antes de encender la máquina mantener pulsados el **o** y el **8**, soltar al oir un pitido
  - En el panel que muestra marcamos os siguientes números:
